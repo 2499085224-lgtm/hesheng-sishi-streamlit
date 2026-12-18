@@ -1,0 +1,12 @@
+{
+  "name": "hesheng-sishi",
+  "main": "index.html",
+  "js-flags": "--expose-gc",
+  "window": {
+    "title": "禾生四时",
+    "toolbar": false,
+    "width": 960,
+    "height": 720,
+    "icon": "icon/icon.png"
+  }
+}

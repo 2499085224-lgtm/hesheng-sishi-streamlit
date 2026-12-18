@@ -1,0 +1,46 @@
+《禾生四时》音频素材鸣谢
+
+音乐：《Liyan》— elerya（源 MP3 元数据署名 Audibert jd），OpenGameArt，CC BY 3.0。
+来源：https://opengameart.org/content/liyan
+许可：https://creativecommons.org/licenses/by/3.0/
+为 RPG Maker MV 转换为 OGG 与 M4A 格式。
+
+音效（CC0）：
+“Stream River Water Up Close” — jackthemurray，Freesound 433589：https://freesound.org/people/jackthemurray/sounds/433589/
+“Walking through Mud” — Breviceps，Freesound 508179：https://freesound.org/people/Breviceps/sounds/508179/
+“Wood Creak Single V5” — Rudmer_Rotteveel，Freesound 506660：https://freesound.org/people/Rudmer_Rotteveel/sounds/506660/
+“Park ambiences” — Thimras，OpenGameArt（田野风声片段）：https://opengameart.org/content/park-ambiences
+
+新增音效（CC0）：
+“MUDDY AND WET FOOTSTEPS.wav” — Alex_hears_things，Freesound 376809：https://freesound.org/people/Alex_hears_things/sounds/376809/
+“RiceGrains1.wav”与“RiceGrains3.wav” — juanforeromusic，Freesound 464007、464005：https://freesound.org/people/juanforeromusic/sounds/464007/ https://freesound.org/people/juanforeromusic/sounds/464005/
+“G27-04-Wood Pulley Creak.wav” — craigsmith，Freesound 438350：https://freesound.org/people/craigsmith/sounds/438350/
+“Small river stream” — klau78，Freesound 546804：https://freesound.org/people/klau78/sounds/546804/
+“Dry Grass Rustle.wav” — TheSupremeMuffinPooter，Freesound 525268：https://freesound.org/people/TheSupremeMuffinPooter/sounds/525268/
+
+
+本轮替换与新增（均为 CC0）：
+配乐“Asianoriental2” — tozan，OpenGameArt：https://opengameart.org/content/asianoriental2 。转换为 RPG Maker MV OGG/M4A；用于标题及春日主线，低音量连续播放。
+“Squelch.flac” — billox30，Freesound 167927：https://freesound.org/people/billox30/sounds/167927/ 。截取并柔化为湿泥填土声 Hesheng_MudPack。
+“Wooden mallet” — leo153，Freesound 535629：https://freesound.org/people/leo153/sounds/535629/ 。截取并低通为木夯声 Hesheng_WoodMallet。
+“Distant Thunder Clap_Gentle.wav” — mikala_oidua，Freesound 347562：https://freesound.org/people/mikala_oidua/sounds/347562/ 。低通、淡入淡出后用于惊蛰转场 Hesheng_DistantThunder。
+
+
+第一章「修埂、验水、惊蛰」音频（Freesound，均为 CC0）：
+- 湿泥 A/B：chris_dagorne，Mud squelches from child walking along woodland path，https://freesound.org/people/chris_dagorne/sounds/563155/
+- 木夯 A/B：Stefan021，Wooden Gavel Hits，https://freesound.org/people/Stefan021/sounds/798872/
+- 开闸：BenHarmSound，Small Creek Runs over Sand Bank，https://freesound.org/people/BenHarmSound/sounds/818504/
+- 缺口漏水：JoeDoe22，water splash and drip，https://freesound.org/people/JoeDoe22/sounds/462578/
+- 惊蛰远雷：TRP，230823 Thunder, dry distant rolling，https://freesound.org/people/TRP/sounds/717890/
+- 春鸟：jakubp.jp，AMBBird_Birds In Rural Area Early Spring Morning，https://freesound.org/people/jakubp.jp/sounds/566147/
+- 原创四音种谷动机使用 nanliu_music 的古筝单音采样，https://freesound.org/people/nanliu_music/sounds/847157/
+授权：https://creativecommons.org/publicdomain/zero/1.0/ 。录音经剪辑与混音，导出 OGG 和 M4A。
+
+
+本轮新增（均为 Freesound CC0，授权 https://creativecommons.org/publicdomain/zero/1.0/ ；源下载保留于 src/，裁切转码为 OGG 与 M4A）：
+- 连枷木击加谷声 Hesheng_FlailHit / Hesheng_FlailHitAlt：Stefan021，Wooden Gavel Hits，https://freesound.org/people/Stefan021/sounds/798872/ （取单次击打）叠加谷粒声
+- 谷粒声（FlailHit 尾音）：Amandha，https://freesound.org/people/Amandha/sounds/407001/
+- 谷粒声（FlailHitAlt 尾音）：bassimat，https://freesound.org/people/bassimat/sounds/823855/
+- 刮木（刮平斗口）Hesheng_WoodScrape：Ev-Dawg，https://freesound.org/people/Ev-Dawg/sounds/342941/
+- 温和雨 Hesheng_GentleRain：shelbyshark，https://freesound.org/people/shelbyshark/sounds/501243/
+- 木槽流水 Hesheng_TroughFlow：BenHarmSound，Small Creek Runs over Sand Bank，https://freesound.org/people/BenHarmSound/sounds/818504/
