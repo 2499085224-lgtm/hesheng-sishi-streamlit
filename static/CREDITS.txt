@@ -1,0 +1,63 @@
+《禾生四时》音频素材鸣谢
+
+音乐：《Liyan》— elerya（源 MP3 元数据署名 Audibert jd），OpenGameArt，CC BY 3.0。
+来源：https://opengameart.org/content/liyan
+许可：https://creativecommons.org/licenses/by/3.0/
+为 RPG Maker MV 转换为 OGG 与 M4A 格式。
+
+音效（CC0）：
+“Stream River Water Up Close” — jackthemurray，Freesound 433589：https://freesound.org/people/jackthemurray/sounds/433589/
+“Walking through Mud” — Breviceps，Freesound 508179：https://freesound.org/people/Breviceps/sounds/508179/
+“Wood Creak Single V5” — Rudmer_Rotteveel，Freesound 506660：https://freesound.org/people/Rudmer_Rotteveel/sounds/506660/
+“Park ambiences” — Thimras，OpenGameArt（田野风声片段）：https://opengameart.org/content/park-ambiences
+
+新增音效（CC0）：
+“MUDDY AND WET FOOTSTEPS.wav” — Alex_hears_things，Freesound 376809：https://freesound.org/people/Alex_hears_things/sounds/376809/
+“RiceGrains1.wav”与“RiceGrains3.wav” — juanforeromusic，Freesound 464007、464005：https://freesound.org/people/juanforeromusic/sounds/464007/ https://freesound.org/people/juanforeromusic/sounds/464005/
+“G27-04-Wood Pulley Creak.wav” — craigsmith，Freesound 438350：https://freesound.org/people/craigsmith/sounds/438350/
+“Small river stream” — klau78，Freesound 546804：https://freesound.org/people/klau78/sounds/546804/
+“Dry Grass Rustle.wav” — TheSupremeMuffinPooter，Freesound 525268：https://freesound.org/people/TheSupremeMuffinPooter/sounds/525268/
+
+
+本轮替换与新增（均为 CC0）：
+配乐“Asianoriental2” — tozan，OpenGameArt：https://opengameart.org/content/asianoriental2 。转换为 RPG Maker MV OGG/M4A；用于标题及春日主线，低音量连续播放。
+“Squelch.flac” — billox30，Freesound 167927：https://freesound.org/people/billox30/sounds/167927/ 。截取并柔化为湿泥填土声 Hesheng_MudPack。
+“Wooden mallet” — leo153，Freesound 535629：https://freesound.org/people/leo153/sounds/535629/ 。截取并低通为木夯声 Hesheng_WoodMallet。
+“Distant Thunder Clap_Gentle.wav” — mikala_oidua，Freesound 347562：https://freesound.org/people/mikala_oidua/sounds/347562/ 。低通、淡入淡出后用于惊蛰转场 Hesheng_DistantThunder。
+
+
+第一章「修埂、验水、惊蛰」音频（Freesound，均为 CC0）：
+- 湿泥 A/B：chris_dagorne，Mud squelches from child walking along woodland path，https://freesound.org/people/chris_dagorne/sounds/563155/
+- 木夯 A/B：Stefan021，Wooden Gavel Hits，https://freesound.org/people/Stefan021/sounds/798872/
+- 开闸：BenHarmSound，Small Creek Runs over Sand Bank，https://freesound.org/people/BenHarmSound/sounds/818504/
+- 缺口漏水：JoeDoe22，water splash and drip，https://freesound.org/people/JoeDoe22/sounds/462578/
+- 惊蛰远雷：TRP，230823 Thunder, dry distant rolling，https://freesound.org/people/TRP/sounds/717890/
+- 春鸟：jakubp.jp，AMBBird_Birds In Rural Area Early Spring Morning，https://freesound.org/people/jakubp.jp/sounds/566147/
+- 原创四音种谷动机使用 nanliu_music 的古筝单音采样，https://freesound.org/people/nanliu_music/sounds/847157/
+授权：https://creativecommons.org/publicdomain/zero/1.0/ 。录音经剪辑与混音，导出 OGG 和 M4A。
+
+
+本轮新增（均为 Freesound CC0，授权 https://creativecommons.org/publicdomain/zero/1.0/ ；源下载保留于 src/，裁切转码为 OGG 与 M4A）：
+- 连枷木击加谷声 Hesheng_FlailHit / Hesheng_FlailHitAlt：Stefan021，Wooden Gavel Hits，https://freesound.org/people/Stefan021/sounds/798872/ （取单次击打）叠加谷粒声
+- 谷粒声（FlailHit 尾音）：Amandha，https://freesound.org/people/Amandha/sounds/407001/
+- 谷粒声（FlailHitAlt 尾音）：bassimat，https://freesound.org/people/bassimat/sounds/823855/
+- 刮木（刮平斗口）Hesheng_WoodScrape：Ev-Dawg，https://freesound.org/people/Ev-Dawg/sounds/342941/
+- 温和雨 Hesheng_GentleRain：shelbyshark，https://freesound.org/people/shelbyshark/sounds/501243/
+- 木槽流水 Hesheng_TroughFlow：BenHarmSound，Small Creek Runs over Sand Bank，https://freesound.org/people/BenHarmSound/sounds/818504/
+
+《齐民要术》书影（img/pictures/HeshengY_QiminLeaf.png）
+版本：四部丛刊景明钞本，第一册；中国国家图书馆藏本影印，Wikimedia Commons 文件 NLC892-412000003467-229570。
+来源：https://commons.wikimedia.org/wiki/File:NLC892-412000003467-229570_%E9%BD%8A%E6%B0%91%E8%A6%81%E8%A1%93_%E7%AC%AC1%E5%86%8A.pdf
+页码：PDF 第 3 页（第一册序，版心标“序”）。
+授权：公有领域（Public Domain）。
+说明：仅取原扫描单页局部并缩放，保留版心与原字，未加仿古滤镜，未用 AI 生成；游戏内离线读取该 PNG，不打包整本 PDF。
+
+【问农 · 文献依据】
+书中短句按所列电子文本摘录，保留原字形。卷次依所列版本。白话提示、游戏时序、关卡数字与题跋为创作。
+《便民图纂》卷二·耕获类　https://www.shidianguji.com/zh/book/CADAL02092573/chapter/1lcrqro231iqr
+《王祯农书》卷十一·围田　https://zh.wikisource.org/wiki/王氏農書_(四庫全書本)/卷11
+《王祯农书》卷十八·翻车　https://zh.wikisource.org/wiki/王氏農書_(四庫全書本)/卷18
+《王祯农书》卷十四·连耞　https://zh.wikisource.org/wiki/王氏農書_(四庫全書本)/卷14
+《齐民要术》卷二·水稻第十一　https://zh.wikisource.org/wiki/齊民要術/卷第二
+《四民月令》三月、十月　https://zh.wikisource.org/wiki/四民月令
+游戏的木翻车是脚踏龙骨翻车。村庄与人物为虚构。季节村路、秧床、翻车、秋田、芽谷及稻束使用项目提供的 art_v3_raw 图稿。

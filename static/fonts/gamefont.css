@@ -1,0 +1,17 @@
+@font-face {
+    font-family: GameFont;
+    src: url("SourceHanSerifSC-Regular.otf") format("opentype");
+    font-display: block;
+}
+
+.IIV::-webkit-media-controls-play-button,
+video::-webkit-media-controls-start-playback-button {
+    opacity: 0;
+    pointer-events: none;
+    width: 5px;
+}
+@font-face {
+    font-family: HeshengTitle;
+    src: url("LXGWWenKai-Regular.ttf") format("truetype");
+    font-display: block;
+}
